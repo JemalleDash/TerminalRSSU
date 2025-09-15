@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <header class="menu">
+        <div class="menu__left">
+            <img src="img/logo.png" alt="" class="menu__img">
+            <h1 class="menu__h1" id="main">ФИЛИАЛ РГСУ  В Г. ПЯТИГОРСКЕ <br> СТАВРОПОЛЬСКОГО  КРАЯ</h1>
+        </div> 
+
+        <div class="menu__right">
+            <script>
+                var months = new Array(13);
+                months[1]="января"; months[2]="февраля"; months[3]="марта"; months[4]="апреля"; months[5]="мая"; months[6]="июня"; months[7]="июля"; months[8]="августа"; months[9]="сентября"; months[10]="октября"; months[11]="ноября"; months[12]="декабря";
+              
+                var time = new Date();
+                var thismonth = months[time.getMonth() + 1];
+                var date = time.getDate();
+                var thisyear = time.getYear();
+                var day = time.getDay() + 1;
+              
+                if (thisyear < 2000)
+                    thisyear = thisyear + 1900;
+                if (day == 1) DayofWeek = "Воскресенье";
+                if (day == 2) DayofWeek = "Понедельник";
+                if (day == 3) DayofWeek = "Вторник";
+                if (day == 4) DayofWeek = "Среда";
+                if (day == 5) DayofWeek = "Четверг";
+                if (day == 6) DayofWeek = "Пятница";
+                if (day == 7) DayofWeek = "Суббота";
+              </script>
+                          
+              <script>           
+              setInterval(function() {
+                var cd = new Date();
+                var clockdat = document.getElementById("clockdat");
+                clockdat.innerHTML = cd.toLocaleTimeString();
+              }, 1000);
+              </script>
+                
+              <div class="center">
+                <span id="clockdat"></span> <br>
+                <span >
+                <script>
+                    document.write(date+" ");
+                    document.write(thismonth+ " "+thisyear+" "+"года"+" — "+ DayofWeek);
+                </script>
+                </span>
+              </div>
+        </div>
+    </header>
+        <div class="container">
+            <div class="container__left">
+                <h2>О нас</h2>
+                <p class="container__text">Филиал РГСУ в г. Пятигорске является не только центром подготовки высококвалифицированных кадров для Северо-Кавказского региона, но и создает благоприятные условия для укрепления добрососедских отношений между народами Северного Кавказа, способствуя стабилизации социально-экономической ситуации и общественного согласия в регионе. Филиал РГСУ в г. Пятигорске является многопрофильным образовательно-научным комплексом с широко развитой инфраструктурой и современной материально-технической базой, обеспечивающим качественную подготовку специалистов по экономико-управленческим и социально-гуманитарным специальностям для Ставропольского края, республик Северного Кавказа и других субъектов Российской Федерации. Кроме того, в филиале успешно реализуются программы дополнительного образования, профессиональной переподготовки и повышения квалификации.</p>
+                <h3>ЦИФРЫ И ФАКТЫ</h3>
+                <div class="container__facts">
+                    <div class="container__up">
+                        <ul class="container__ul">
+                            <li class="container__li">
+                                <img src="img/faundation.png" alt="" class="container__img">
+                                <h4 class="container__h4">1995</h4>
+                                <p class="container__p">Год основания филиала</p>
+                            </li>
+                            <li class="container__li">
+                                <img src="img/1.png" alt="" class="container__img">
+                                <h4 class="container__h4">1</h4>
+                                <p class="container__p">Первый и единственный <br> государственный социальный <br> вуз в Ставропольском крае
+                                </p>
+                            </li>
+                            <li class="container__li">
+                                <img src="img/keppy_.png" alt="" class="container__img">
+                                <h4 class="container__h4">6</h4>
+                                <p class="container__p">Направлений подготовки <br> бакалавриата</p>
+                            </li>
+                        </ul>
+                    </div>
+    
+                    <div class="container__down">
+                        <ul class="container__ul">
+                            <li class="container__li">
+                                <img src="img/keppy.png" alt="" class="container__img">
+                                <h4 class="container__h4">4</h4>
+                                <p class="container__p">Специальности среднего <br> профессионального <br> образования открыто и <br> планируется к открытию</p>
+                            </li>
+                            <li class="container__li">
+                                <img src="img/book.png" alt="" class="container__img">
+                                <h4 class="container__h4">23840</h4>
+                                <p class="container__p">Человек прошли обучение по <br> дополнительным <br> образовательным программам <br> повышения квалификации и <br> профессиональной подготовки</p>
+                            </li>
+                            <li class="container__li">
+                                <img src="img/sotsfak_11_.png" alt="" class="container__img">
+                                <h4 class="container__h4">13254</h4>
+                                <p class="container__p">Выпускника филиала</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="container__lev">
+                    <div class="container__lev__left">
+                        <div class="lev">
+                            <div class="lev__left">
+                                <img src="img/200219800672_111014.jpg" alt="" class="lev__img">
+                            </div>
+                        
+            
+                        <div class="lev__right">
+                            <h4 class="lev__h4">АВАНЕСОВ <br> ЛЕВ ЭДУАРДОВИЧ
+                            </h4>
+                            <p class="lev__text">Директор филиала РГСУ в г.Пятигорске <br>
+            
+                                Кандидат исторических наук, доцент</p>
+                            </div>  
+                        </div>
+                    </div>
+                    </div>
+                    <div class="container__deputies">
+                        <div class="deputies">
+                            <h3>ЗАМЕСТИТЕЛИ</h3>
+                            <ul class="deputies__ul">
+                                <li class="deputies__li">
+                                    <img src="img/asrieva_e_n_big.jpg" alt="" class="deputies__img">
+                                    <h4 class="deputies__h4">Асриева <br>
+            
+                                        Екатерина Николаевна</h4>
+                                    <p class="deputies__p">Заместитель директора по <br> воспитательной работе <br>
+            
+                                        Кандидат социологических наук</p>
+                                </li>
+                                <li class="deputies__li">
+                                    <img src="img/Lena2.jpg" alt="" class="deputies__img">
+                                    <h4 class="deputies__h4">Рылева <br>
+            
+                                        Елена Валерьевна</h4>
+                                    <p class="deputies__pTwo">Заместитель директора по <br> учебной работе</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mashuk">
+                        <h2 id="mashuk">ОЗДОРОВИТЕЛЬНО - РЕКРЕАЦИОННЫЙ ЦЕНТР «МАШУК»</h2>
+                        <img src="img/Mashuk.jpg" alt="" class="mashuk__img">
+                        <p class="mashuk__text">Центр круглогодичного действия прекрасно подходит для курортного лечения и семейного отдыха, бизнес - встреч и переговоров, корпоративных мероприятий различного формата, возможно и проживание любителей активного отдыха – восстановить силы после увлекательных Экскурсий и походов. <br>
+<br>
+                            ОРЦ «Машук» расположен в центре курортной зоны города Пятигорска, на живописном склоне одноименной горы Машук. <br>
+                            <br>
+                            В непосредственной близости от гостиницы находятся большое количество достопримечательностей и объекты лечебно-оздоровительной инфраструктуры города-курорта федерального значения: <br> <br>
+                            • парк «Цветник»,<br> <br>
+
+                            • питьевые бюветы источников №1, №4, №7, №19,<br> <br>
+                            
+                            • центральная питьевая галерея г. Пятигорска,<br> <br>
+                            
+                            • верхняя радоновая лечебница,<br> <br>
+                            
+                            • Пятигорский ингаляторий,<br> <br>
+                            
+                            • дом-музей М.Ю. Лермонтова,<br> <br>
+                            
+                            • канатная дорога,<br> <br>
+                            
+                            • озеро Провал,<br> <br>
+                            
+                            • Пятигорский краеведческий музей и др.<br> <br>
+
+                            Это современное семиэтажное здание, с полной инфраструктурой на 4-х этажах которого расположены комфортабельные номера, каждый из которых имеет отдельный санузел. Практически все номера имеют выход на балкон. Здание ОРЦ «Машук» оборудовано для проживания лиц с ограниченными возможностями. <br><br>
+
+Для гостей Центра «Машук» на первом этаже работает столовая, с возможностью свободного выбора блюд по меню. Возможно проживание по тарифу с завтраком, полу- или полным пансионом. <br><br>
+
+У гостей имеется возможность получить дополнительные платные услуги по организации и обеспечению научно-практических и иных мероприятий с использованием аудиторий, помещений, актового зала на 120 мест.<br><br>
+
+Имеется бесплатна охраняемая парковка.
+                        </p>
+                    </div>
+                    <div class="map__info">
+                        <div class="map__left">
+                            <h2 class="map__h2" id="contacts">Контакты</h2>
+                            <p class="map__phoneOne">8 (928) 348-84-84</p>
+                            <p class="map__phoneTwo">8 (8793) 33-60-97</p>
+                            <p class="map__phoneThree">8 (495) 255-67-67</p>
+                            <p class="map__mail">✉ pjatigorsk@rgsu.net</p>
+                            <p class="map__text">График работы: <br>
+                
+                                понедельник – пятница
+                                
+                                09:00 – 18:00 <br>
+                                
+                                выходной – суббота, воскресенье</p>
+                                <div class="map__down">
+                                    <ul class="map__ul">
+                                        <li class="map__li"><a onclick="isModern()"><img src="img/youtube.png" alt="" class="map__icon"></a></li>
+                                        <li class="map__li"><a onclick="isModernTwo()"><img src="img/vk.png" alt="" class="map__icon"></a></li>
+                                        <li class="map__li"><a onclick="isModernThree()"><img src="img/telegram.png" alt="" class="map__icon"></a></li>
+                                        <li class="map__li"><a onclick="isModernFour()"><img src="img/whatsapp.png" alt="" class="map__icon"></a></li>
+                                    </ul>
+                                </div>
+                                <img src="img/149421_OTYQWC_141.jpg" alt="" class="map__img">
+                        </div>
+                    </div>
+            </div>
+            <div class="container__right">
+                <ul class="menu__ul">
+                    <li class="menu__li"><a href="#main" class="menu__a">Главная</a></li>
+                    <li class="menu__li"><a href="" class="menu__a">Отделы</a></li>
+                    <li class="menu__li li__three"><a href="#mashuk" class="menu__a menu__aThree">ОРЦ «Машук»</a></li>
+                    <li class="menu__li"><a href="#contacts" class="menu__a">Контакты</a></li>
+                </ul>
+            </div>
+            </div>
+            <div class="modal" id="modern"  >
+                <a class="delete__btn" onclick="isModern()"></a>
+                <div class="modal_inside" style=" align-items: center; display: flex; flex-direction: column;">
+                    <img src="img/ютуб.jpeg" alt="">
+                </div>
+            </div>
+            <div class="modal" id="modernTwo"  >
+                <a class="delete__btn" onclick="isModernTwo()"></a>
+                <div class="modal_inside" style=" align-items: center; display: flex; flex-direction: column;">
+                    <img src="img/вк.jpeg" alt="">
+                </div>
+            </div>
+            <div class="modal" id="modernThree"  >
+                <a class="delete__btn" onclick="isModernThree()"></a>
+                <div class="modal_inside" style=" align-items: center; display: flex; flex-direction: column;">
+                    <img src="img/телега.jpeg" alt="">
+                </div>
+            </div>
+            <div class="modal" id="modernFour"  >
+                <a class="delete__btn" onclick="isModernFour()"></a>
+                <div class="modal_inside" style=" align-items: center; display: flex; flex-direction: column;">
+                    <img src="img/ватсап.jpeg" alt="">
+                </div>
+            </div>
+            <style>
+                .delete__btn{
+                    color: rgba(0, 0, 0, 0);
+                    position: absolute;
+                    width: 100%;
+                    height: 100%;
+                }
+                .modal_inside{
+                    position: relative;
+                }
+                .modal{
+                    z-index: 5;
+                    top:0px;
+                    width: 100%;
+                    height: 100%;
+                    background-color: rgba(0, 0, 0, 0.5);
+                    opacity: 0;
+                    visibility: hidden;
+                    position: fixed;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    transition: 300ms;
+                }
+                .modality{
+                    opacity: 1;
+                    visibility:visible;
+                    transition: 300ms;
+                }
+            </style>
+            <script>
+                var modern = document.querySelector('#modern')
+                function isModern() {
+                    modern.classList.toggle('modality')
+                }
+                var modernTwo = document.querySelector('#modernTwo')
+                function isModernTwo() {
+                    modernTwo.classList.toggle('modality')
+                }
+                var modernThree = document.querySelector('#modernThree')
+                function isModernThree() {
+                    modernThree.classList.toggle('modality')
+                }
+                var modernFour = document.querySelector('#modernFour')
+                function isModernFour() {
+                    modernFour.classList.toggle('modality')
+                }
+            </script>
+</body>
+</html>
